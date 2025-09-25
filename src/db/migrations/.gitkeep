@@ -1,0 +1,2 @@
+// This directory will store database migrations
+// Run npm run typeorm:generate-migration -- -n InitialMigration to create your first migration
